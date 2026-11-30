@@ -1,9 +1,17 @@
 # meteo473floodindex
 # **What does this Index tell you?**
 This is a flash flooding index we developed that relies on multiple data points to create a map of potential flash flooding locations
--The 5 variables we deicded to settle on for this FFTI (Fash flooding threat index) were Total precipitation, Precipitable water, water runoff, volumetric soil moisture,   
-and convective available potential energy
-We used the formula (0.30Ctp+0.30Cpwat+0.20watr+0.10soil+0.10cape) wehre c is a 0-1 contribution and all5 C's values add up to a total of 1.
+**The 5 variables we decided to settle on for this FFTI (Flash flooding threat index) were:**
+-*Total precipitation*
+-*Precipitable water*
+-*Water Runoff*
+-*Soil Moisture*   
+-*Convective Available Potential Energy*
+--------------------------------------------------
+We used the formula **(0.30tp+0.30pwat+0.20watr+0.10soil+0.10cape)** where c is a 0-1 contribution and all 5 C's values add up to a total of 1.
+The most important variables (*Total precipitation* and *Precipitable water*) are weighted at 0.30 for its importance in the equation, since they are large contributors for flooding.
+*Water Runoff* are weighted at 0.20 due to being important but not heavily recorded in GFS data.
+*Soil Moisture* and *Convective Available Potential Energy* are weighted the least because though they are important to the data, they have the least amount of impact to the flooding happening.
 
 Why combine these fields. No single field is enough. High PWAT, for example, is common in summer months, without actual flooding occuring. Flash flooding needs heavy rain rates (tp) + deep moisture (PWAT) + a land surface that sheds water (runoff, soil state) + instability to keep rain rates high (CAPE). A weighted sum of normalized ingredients shows where several of these line up.
 
