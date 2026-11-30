@@ -16,7 +16,7 @@ This is a flash flooding index we developed that relies on multiple data points 
 The most important variables **(*Total precipitation* and *Precipitable water*)** are weighted at 0.30 for its importance in the equation, since they are large contributors for flooding.\
 ***Water Runoff*** are weighted at 0.20 due to being important but not heavily recorded in GFS data.\
 ***Soil Moisture*** and ***Convective Available Potential Energy*** are weighted the least because though they are important to the data, they have the least amount of impact to the flooding happening.
----------------------------------------------------
+
 **Why combine these fields?**
 No single field is enough.\ 
 High PWAT, for example, is common in summer months, without actual flooding occuring. 
