@@ -6,7 +6,7 @@ This is a flash flooding index we developed that relies on multiple data points 
 -*Precipitable water*\
 -*Water Runoff*\
 -*Soil Moisture*\
--*Convective Available Potential Energy*\
+-*Convective Available Potential Energy*
 --------------------------------------------------
 We used the formula **(0.30C_tp+0.30C_pwat+0.20C_watr+0.10C_soilw+0.10C_cape)** where c is a 0-1 contribution and all 5 C's values add up to a total of 1.
 The most important variables (*Total precipitation* and *Precipitable water*) are weighted at 0.30 for its importance in the equation, since they are large contributors for flooding.
