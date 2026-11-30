@@ -16,7 +16,11 @@ This is a flash flooding index we developed that relies on multiple data points 
 The most important variables **(*Total precipitation* and *Precipitable water*)** are weighted at 0.30 for its importance in the equation, since they are large contributors for flooding.\
 ***Water Runoff*** are weighted at 0.20 due to being important but not heavily recorded in GFS data.\
 ***Soil Moisture*** and ***Convective Available Potential Energy*** are weighted the least because though they are important to the data, they have the least amount of impact to the flooding happening.
-
-Why combine these fields. No single field is enough. High PWAT, for example, is common in summer months, without actual flooding occuring. Flash flooding needs heavy rain rates (tp) + deep moisture (PWAT) + a land surface that sheds water (runoff, soil state) + instability to keep rain rates high (CAPE). A weighted sum of normalized ingredients shows where several of these line up.
+---------------------------------------------------
+#Why combine these fields?
+No single field is enough.\ 
+High PWAT, for example, is common in summer months, without actual flooding occuring. 
+Flash flooding needs heavy rain rates **(*tp*)** + deep moisture **(*PWAT*)** + a land surface that sheds water **(*water runoff, soil moisture*)** + instability to keep rain rates high **(*CAPE*)**.\
+A weighted sum of normalized ingredients shows where several of these line up.
 
 This index is hypothetically intended for NWS forecasters, county emergency managers and highway/road crews. If they need a quick screening map 6–48 h ahead showing where the flash-flood ingredients overlap, ourindex could potentially be helpful to decide where to message a Flood Watch, pre-position high-water rescue teams, or stage barricades for roads that wash out. The FFTI points to areas for a closer look. It is not a warning, and it does not replace Flash Flood Guidance or radar.
