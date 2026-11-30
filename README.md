@@ -13,9 +13,9 @@ This is a flash flooding index we developed that relies on multiple data points 
 --------------------------------------------------
 **We used the formula *(0.30C_tp+0.30C_pwat+0.20C_watr+0.10C_soilw+0.10C_cape)* where c is a 0-1 contribution and all 5 C's values add up to a total of 1.**
 
-The most important variables (*Total precipitation* and *Precipitable water*) are weighted at 0.30 for its importance in the equation, since they are large contributors for flooding.\
-*Water Runoff* are weighted at 0.20 due to being important but not heavily recorded in GFS data.\
-*Soil Moisture* and *Convective Available Potential Energy* are weighted the least because though they are important to the data, they have the least amount of impact to the flooding happening.
+The most important variables **(*Total precipitation* and *Precipitable water*)** are weighted at 0.30 for its importance in the equation, since they are large contributors for flooding.\
+***Water Runoff*** are weighted at 0.20 due to being important but not heavily recorded in GFS data.\
+***Soil Moisture*** and ***Convective Available Potential Energy*** are weighted the least because though they are important to the data, they have the least amount of impact to the flooding happening.
 
 Why combine these fields. No single field is enough. High PWAT, for example, is common in summer months, without actual flooding occuring. Flash flooding needs heavy rain rates (tp) + deep moisture (PWAT) + a land surface that sheds water (runoff, soil state) + instability to keep rain rates high (CAPE). A weighted sum of normalized ingredients shows where several of these line up.
 
