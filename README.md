@@ -1,8 +1,8 @@
 # meteo473floodindex
 # **What does this Index tell you?**
-This is a flash flooding index we developed that relies on multiple data points to create a map of potential flash flooding locations.\
+This is a flash flooding index we developed that relies on multiple data points to create a map of potential flash flooding locations.
 -----------------------------------------------
-**The 5 variables we decided to settle on for this FFTI (Flash flooding threat index) were:**\
+**The 5 variables we decided to settle on for this FFTI (Flash flooding threat index) were:**
 
 -*Total precipitation*\
 -*Precipitable water*\
