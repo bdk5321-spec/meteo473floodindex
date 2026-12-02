@@ -19,7 +19,7 @@ This is a flash flooding index we developed that relies on multiple data points 
 
 -----------------------------------------------------
 **Why combine these fields?**
-No single field is enough.\ 
+No single field is enough.
 High PWAT, for example, is common in summer months, without actual flooding occuring. 
 Flash flooding needs heavy rain rates **(*tp*)** + deep moisture **(*PWAT*)** + a land surface that sheds water **(*water runoff, soil moisture*)** + instability to keep rain rates high **(*CAPE*)**.\
 A weighted sum of normalized ingredients shows where several of these line up.
