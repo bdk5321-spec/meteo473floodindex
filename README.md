@@ -18,7 +18,7 @@ This is a flash flooding index we developed that relies on multiple data points 
 -***Soil Moisture*** and ***Convective Available Potential Energy*** are weighted the least because though they are important to the data, they have the least amount of impact to the flooding happening.
 
 -----------------------------------------------------
-**Why combine these fields?**/
+**Why combine these fields?**\
 No single field is enough.
 High PWAT, for example, is common in summer months, without actual flooding occuring. 
 Flash flooding needs heavy rain rates **(*tp*)** + deep moisture **(*PWAT*)** + a land surface that sheds water **(*water runoff, soil moisture*)** + instability to keep rain rates high **(*CAPE*)**.\
