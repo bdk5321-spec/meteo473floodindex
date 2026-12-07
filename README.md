@@ -34,7 +34,8 @@ This index is hypothetically intended for NWS forecasters, county emergency mana
 ----------------------------------------------------
 # **Website Links and Files** 
 The link to the Flash Flood Index is linked below:/
-**https://www.meteo.psu.edu/meteo473/fa26/group6/**/
+**https://www.meteo.psu.edu/meteo473/fa26/group6/**
+
 ** The raw files are:**/
 **Index**
 [index.html](https://github.com/user-attachments/files/35985697/index.html)
