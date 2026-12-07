@@ -1,5 +1,5 @@
 # meteo473 Flash Flood Index
-#**Purpose**
+# **Purpose**
 Use for Emergency Alert Services and People in Risk of Flash Flooding
 -----------------------------------------------
 # **What does this Index tell you?**
