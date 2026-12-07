@@ -36,8 +36,8 @@ This index is hypothetically intended for NWS forecasters, county emergency mana
 The link to the Flash Flood Index is linked below:/
 **https://www.meteo.psu.edu/meteo473/fa26/group6/**
 
-** The raw files are:**/
-**Index**
+**The raw files are:**/
+**Index**/
 [index.html](https://github.com/user-attachments/files/35985697/index.html)
 
 <!DOCTYPE html>
@@ -367,8 +367,8 @@ The link to the Flash Flood Index is linked below:/
   </script>
 </body>
 </html>
-
-**Script**
+---------------------------------------------------------
+**Script**/
 [script.js](https://github.com/user-attachments/files/35986179/script.js)
 /* =========================================================
    FFTI · Flash Flood Threat Index · client-side engine
@@ -1274,8 +1274,8 @@ function start() {
 }
 if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
 else start();
-
-**Style**
+---------------------------------------------
+**Style**/
 [styles.css](https://github.com/user-attachments/files/35986335/styles.css)
 /* =========================================================
    FFTI · Flash Flood Threat Index · stylesheet
