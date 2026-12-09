@@ -32,7 +32,7 @@ This index is hypothetically intended for NWS forecasters, county emergency mana
 
 **It is not a warning, and it does not replace Flash Flood Guidance or radar.**
 -----------------------------------------------------
-**Software used is HERBIE which uses GFS, **
+**Software used is HERBIE which uses GFS, pathlib, xarray, cartopy, numpy, pandas, and matplotlib.  **
 ----------------------------------------------------
 # **Website Links and Files** 
 The link to the Flash Flood Index is linked below:
