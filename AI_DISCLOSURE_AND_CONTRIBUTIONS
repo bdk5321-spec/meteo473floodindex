@@ -1,0 +1,25 @@
+# MS3: individual contributions and AI-use disclosure
+
+**Group / index:** Group 6 (Merlin Libent+ Bennett Kavalow-Huie)
+
+**Member 1: Merlin Libent**
+
+- Files, sections and tasks I directly contributed: I directly contributed the GITHUB files alomg with terminal code used to set up the website.
+- How I tested the parts I worked on: Running the website to make sure the interactive map was working and not giving errors at the different timesteps.
+- One specific choice I made and why: To have an interactive map on the website that is able to run data from any time instead of only our event, because we wanted the website to be able to be used outside of the one event in 2023.
+- AI tools used (or "none"):I used clause Ai to generate most of the CSS, JS, and HTML. 
+- Example prompts, generated output and where incorporated: Some prompts I asked it were
+- Corrections / tests of AI output and what I learned: Running the risk map so the data would show up took multiple runs with Claude to remove the error from the code that wouldn't allow GFS data to be visible. Some files had to be fixed when given N/A data so the rest of the code wouldn't break as result. Along with clearifying the .css file to be overall more clean and polished.
+
+**Member 2: Bennett Kavalow-Huie**
+
+- Files, sections and tasks I directly contributed: I coded/prompted most of the website, including smoothing out bugs with the interative map, changing headers, colors, and background images with CSS, as well as making sure the GFS data was coming through via javascript.
+- How I tested the parts I worked on: I kept going back an forth with claude for a good portion of the time, so any time an error came back, I first tried to figure out why it was happening, and then though claude , after making sure it had all of the information it needed, I would then ask it for specific fixes with the website, and If I was running into the same error multiple times, I would  the question in a different way until I got something that runs.
+- One specific choice I made and why: One specific choice I made was to make the map interecive and synced to the GFS data, that was you can get any data you wanted back to 2022 for any area of the continental united states. 
+- AI tools used (or "none"): Claude(Anthropic) 
+- Example prompts, generated output and where incorporated: "Can you change the source you're pulling the base map from?" "The header is too big here, change it" "Can you add this photo in the background?". I used the updated version of the code it gave me each time I prompted it, and if there was an issue I came back and was more specific or had a new issue until I had the website I wanted.
+- Corrections / tests of AI output and what I learned: One instance of Caude I had to correct was the interactive map. For a while, there was no color whatsoever on the map. It was clear when you ran your mouse over it that the data was loadig in, but nothing was appearing on the map. I had to have it change the source it was trying to pull the map from becuase it was not free to use and there was a watermark preventing me from seeing anything valuble.
+
+**Group statement:** [Describe how work was coordinated, reviewed, and integrated. Include all members.] Work was coordinated evenly since MS3 was worked on in class with both members present. Every piece of code was reviewed together and integrated with the combined work of each person. 
+
+> MS3 allows extensive generative-AI code help, but it must be disclosed. Every member should be able to explain and demonstrate the code they submit. Do not share secrets or private information with public AI tools.
