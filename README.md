@@ -31,6 +31,8 @@ A weighted sum of normalized ingredients shows where several of these line up.
 This index is hypothetically intended for NWS forecasters, county emergency managers and highway/road crews. If they need a quick screening map 6–48 hours ahead showing where the flash-flood ingredients overlap, our index could potentially be helpful to decide where to message a Flood Watch, pre-position high-water rescue teams, or stage barricades for roads that wash out. The FFTI points to areas for a closer look. 
 
 **It is not a warning, and it does not replace Flash Flood Guidance or radar.**
+-----------------------------------------------------
+**Software used is HERBIE which uses GFS, **
 ----------------------------------------------------
 # **Website Links and Files** 
 The link to the Flash Flood Index is linked below:/
@@ -41,11 +43,14 @@ The link to the Flash Flood Index is linked below:/
 **Index:**
 [index.html](https://github.com/user-attachments/files/35985697/index.html)
 
-
 **Script:**
 [script.js](https://github.com/user-attachments/files/35986179/script.js)
 
 **Style:**
 [styles.css](https://github.com/user-attachments/files/35986335/styles.css)
+
+**Images:**
+<img width="1280" height="721" alt="nc-storm-surge-2b-ap" src="https://github.com/user-attachments/assets/d1fd3436-331c-42b9-b9b5-72b34459f606" />
+
 
 
