@@ -34,6 +34,9 @@ This index is hypothetically intended for NWS forecasters, county emergency mana
 -----------------------------------------------------
 Software used is HERBIE which uses GFS, pathlib, xarray, cartopy, numpy, pandas, and matplotlib.  
 ----------------------------------------------------
+**How to reproduce**/
+Using the MS1, MS2, and the code within our website, you are able to reproduce this code with the help of GFS data. MS2 demonstrates how to create the maps used for the website along with the equations used to calculate data.
+----------------------------------------------------
 # **Website Links and Files** 
 The link to the Flash Flood Index is linked below:
 **https://www.meteo.psu.edu/meteo473/fa26/group6/**
