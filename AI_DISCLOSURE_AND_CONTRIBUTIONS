@@ -7,7 +7,7 @@
 - Files, sections and tasks I directly contributed: I directly contributed the GITHUB files alomg with terminal code used to set up the website.
 - How I tested the parts I worked on: Running the website to make sure the interactive map was working and not giving errors at the different timesteps.
 - One specific choice I made and why: To have an interactive map on the website that is able to run data from any time instead of only our event, because we wanted the website to be able to be used outside of the one event in 2023.
-- AI tools used (or "none"):I used clause Ai to generate most of the CSS, JS, and HTML. 
+- AI tools used (or "none"):We used claude Ai to generate most of the CSS, JS, and HTML. 
 - Example prompts, generated output and where incorporated: Some prompts I asked it were
 - Corrections / tests of AI output and what I learned: Running the risk map so the data would show up took multiple runs with Claude to remove the error from the code that wouldn't allow GFS data to be visible. Some files had to be fixed when given N/A data so the rest of the code wouldn't break as result. Along with clearifying the .css file to be overall more clean and polished.
 
