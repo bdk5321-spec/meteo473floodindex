@@ -35,21 +35,10 @@ This index is hypothetically intended for NWS forecasters, county emergency mana
 **Software used is HERBIE which uses GFS, **
 ----------------------------------------------------
 # **Website Links and Files** 
-The link to the Flash Flood Index is linked below:/
+The link to the Flash Flood Index is linked below:
 **https://www.meteo.psu.edu/meteo473/fa26/group6/**
 
-**The raw files are:**
-
-**Index:**
-[index.html](https://github.com/user-attachments/files/35985697/index.html)
-
-**Script:**
-[script.js](https://github.com/user-attachments/files/35986179/script.js)
-
-**Style:**
-[styles.css](https://github.com/user-attachments/files/35986335/styles.css)
-
-**Images:**
+**Images used:**
 <img width="1280" height="721" alt="nc-storm-surge-2b-ap" src="https://github.com/user-attachments/assets/d1fd3436-331c-42b9-b9b5-72b34459f606" />
 
 
